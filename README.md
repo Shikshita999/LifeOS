@@ -150,5 +150,5 @@ npm run dev
 
 ## 📄 License & Attribution
 
-Designed and developed by **Himanshu** ([@iamcoolhimanshu](https://github.com/iamcoolhimanshu)).  
+Designed and developed by **Shikshita Vishwakarma** ([Shikshita999](https://github.com/Shikshita999?utm_source=chatgpt.com)).  
 *Proprietary and Confidential. All Rights Reserved.*
